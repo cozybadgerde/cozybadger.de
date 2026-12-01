@@ -1,0 +1,29 @@
+[tools]
+"github:cozybadgerde/cress" = "1.0.0"
+"github:shinagawa-web/gomarklint" = "3.3.2"
+taplo = "0.10.0"
+
+[tasks.check]
+description = "Check Markdown and TOML without editing files"
+depends = ["check:markdown", "check:toml", "check:toml-format"]
+
+[tasks."check:markdown"]
+run = "gomarklint && (cd content && gomarklint .)"
+
+[tasks."check:toml"]
+run = "taplo check"
+
+[tasks."check:toml-format"]
+run = "taplo fmt --check"
+
+[tasks.build]
+description = "Build the site into public/"
+run = "cress site build"
+
+[tasks.preview]
+description = "Preview the site locally"
+run = "cress site preview --port 0"
+
+[tasks.fmt]
+description = "Format TOML files"
+run = "taplo fmt"

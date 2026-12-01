@@ -1,0 +1,8 @@
+{
+  "default": true,
+  "rules": {
+    "external-link": false,
+    "heading-level": { "minLevel": 2 },
+    "link-fragments": true
+  }
+}
