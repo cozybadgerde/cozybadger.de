@@ -1,0 +1,15 @@
+[files]
+# Typos only supports English locales; the site content is in German.
+extend-exclude = ["content/**"]
+
+[default]
+check-file = false
+check-filename = false
+
+[type.md]
+check-file = true
+check-filename = true
+
+[default.extend-words]
+Cress = "Cress"
+Woodruff = "Woodruff"

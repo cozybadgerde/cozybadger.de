@@ -2,13 +2,23 @@
 "github:cozybadgerde/cress" = "1.0.0"
 "github:shinagawa-web/gomarklint" = "3.3.2"
 taplo = "0.10.0"
+typos = "1.52.2"
 
 [tasks.check]
-description = "Check Markdown and TOML without editing files"
-depends = ["check:markdown", "check:toml", "check:toml-format"]
+description = "Check Markdown, spelling, and TOML without editing files"
+depends = [
+  "check:markdown",
+  "check:spelling",
+  "check:toml",
+  "check:toml-format",
+]
 
 [tasks."check:markdown"]
 run = "gomarklint && (cd content && gomarklint .)"
+
+[tasks."check:spelling"]
+description = "Check spelling in English Markdown"
+run = "typos"
 
 [tasks."check:toml"]
 run = "taplo check"
