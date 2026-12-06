@@ -1,37 +1,57 @@
 +++
 title = "Cress"
-description = "Cress erstellt statische Websites aus Markdown und einem Theme. Ein Open-Source-Werkzeug von Cozy Badger für kleine Unternehmen und Selbstständige."
-excerpt = "Statische Websites aus Markdown. Für kleine Unternehmen und Selbstständige, ohne Datenbank oder laufendes CMS."
+description = "Cress erstellt statische Websites aus Markdown und TOML und unterstützt lokal installierte Themes."
+excerpt = "Kleine Websites aus Markdown, mit offiziellen Themes und eigenen Schriftarten und Styles."
+
+[image]
+src = "cress.assets/cress-logo.webp"
+alt = "Cress-Logo mit einer Maus unter einem grünen Blatt."
+caption = "Unveränderte Projektgrafik von Daniel Schier unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
 +++
 
-Ich entwickle Cress als Werkzeug für kleine Websites. Es verwandelt Texte
-in Markdown, eine Konfigurationsdatei und ein Theme in fertige
-Website-Dateien. Auch diese Website erstelle ich mit Cress.
+Ich entwickle Cress für kleine Websites. Es erstellt aus Markdown-Seiten,
+einer TOML-Konfigurationsdatei und einem Theme fertige Website-Dateien. Auch
+diese Website entsteht mit Cress. Der Build erzeugt statische HTML- und
+CSS-Dateien, die du mit deinem Hosting-Anbieter veröffentlichen kannst.
 
 ## Für kleine Websites
 
 Eine Unternehmensvorstellung, deine Leistungen, Kontaktinformationen und
 gelegentlich ein Artikel: Dafür brauchst du nicht unbedingt ein laufendes
 Content-Management-System. Mit Cress bleiben die Inhalte in einfachen
-Textdateien. Auf dem Webserver liegen die fertigen Seiten.
+Textdateien. Auf dem Webserver liegen die fertigen Seiten. Dort muss weder
+Cress laufen noch eine Datenbank eingerichtet sein.
 
-Cress bringt Themes mit. Weitere findest du in meiner
-[Theme-Sammlung](https://github.com/cozybadgerde/cress-themes), darunter
-Woodruff, das Theme dieser Website.
+Cress enthält drei Themes für unterschiedliche Arten von Websites. Mit
+Cress 1.1.0 kannst du auch lokale Theme-Pakete aus der offiziellen
+[cress-themes-Sammlung](https://github.com/cozybadgerde/cress-themes)
+verwenden. Lade ein Theme-Archiv herunter und entpacke es in den Ordner
+`themes/` deiner Website. Den Themennamen trägst du in `cress.toml` ein.
+Git brauchst du nicht. Die aktuelle Sammlung setzt Cress 1.1.0 oder neuer
+innerhalb der Version 1 voraus.
+
+Woodruff, das Theme dieser Website, findest du ebenfalls in der Sammlung.
+
+## Eigene Schriftarten und Styles
+
+Seit Cress 1.1.0 kannst du lokale Schriftarten, Stylesheets und HTML-Snippets
+einbinden. So passt du Schrift und Gestaltung an oder ergänzt eigene
+Integrationen. Cress lädt Schriftarten von deiner Website und aktualisiert
+die Vorschau nach Änderungen.
 
 ## Vom Text zur Website
 
-1. Du schreibst deine Inhalte in Markdown und wählst ein Theme.
-2. Du prüfst die Seiten in der lokalen Vorschau.
-3. Cress erstellt die Website-Dateien. Diese lädst du zu deinem Hoster hoch.
+1. Schreibe deine Inhalte in Markdown und wähle ein Theme.
+2. Prüfe die Seiten in der lokalen Vorschau.
+3. Erstelle die fertigen Dateien und lade sie bei deinem Hoster hoch.
 
-Die Erstellung funktioniert offline. Cress übernimmt nicht das Hosting
-oder die Veröffentlichung bei deinem Anbieter.
+Cress erstellt die Website offline. Hosting und Veröffentlichung bei deinem
+Anbieter bleiben bei dir.
 
 ## Offen entwickelt
 
 Cress ist Open Source unter der BSD-3-Clause-Lizenz. Quellcode, Anleitungen
-und Veröffentlichungen findest du auf GitHub.
+und Downloads findest du auf GitHub.
 
 - [Quellcode und Projektübersicht](https://github.com/cozybadgerde/cress)
 - [Installation](https://github.com/cozybadgerde/cress/blob/trunk/docs/INSTALL.md)

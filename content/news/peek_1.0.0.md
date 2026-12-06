@@ -1,26 +1,51 @@
 +++
 title = "Peek 1.0.0 veröffentlicht"
-description = "Peek 1.0.0 marktiert das erste Release von Peek, dem kleinen Tool zum Anzeigen von Serverinformationen."
-excerpt = "Peek 1.0.0 macht es einfacher, Serverinformationen zu verwalten."
+description = "Peek 1.0.0 führt Serverdaten aus SSH-Konfiguration und YAML-Inventar in einer Terminalansicht zusammen."
+excerpt = "Peek zeigt deine Server samt Verbindungsdaten und Herkunft der Angaben in einer Übersicht."
 published_at = "2026-08-01"
+
+[image]
+src = "peek_1.0.0.assets/peek-logo.png"
+alt = "Ein Eichhörnchen neben einem Vorratsschrank und dem Schriftzug Peek."
+caption = "Projektlogo von Cozy Badger."
 +++
 
-## Einführung
+## Warum Peek?
 
-Ich habe immer wieder an mehreren Stellen dieselben Server beschrieben. Meine
-SSH-Konfiguration enthielt die Verbindungsdaten. Eine YAML-Datei, die ich
-manuell pflegte, enthielt den menschlichen Kontext: Wem gehört ein Host, in
-welcher Phase befindet er sich, warum existiert er? Keine der beiden Seiten
-hatte den Überblick, und das Kopieren zwischen ihnen war sofort veraltet.
+Ich hatte Serverdaten an mehreren Stellen gepflegt. In der SSH-Konfiguration
+standen die Verbindungsdaten. Ein YAML-Inventar enthielt Angaben wie
+Zuständigkeit, Umgebung und Aufgabe eines Hosts. Die Informationen
+überschnitten sich, und Änderungen musste ich an mehreren Stellen nachziehen.
 
-Die Tools, die ich fand, waren nicht richtig dimensioniert. Eine umfassende
-Inventarisierungsplattform oder ein Konfigurationsmanagement-Stack war dafür
-viel zu umfangreich. Ein kleines, schreibgeschütztes Tool, mit dem man einfach
-„meine Hosts ansehen und eine Verbindung herstellen“ konnte, gab es nicht. Also
-habe ich Peek entwickelt.
+Für diese Aufgabe wollte ich eine gemeinsame Übersicht, die meine Dateien nur
+liest und mich von dort aus mit einem Host verbinden lässt. Deshalb habe ich
+Peek entwickelt.
 
-## Peek 1.0.0
+## Was Peek 1.0.0 kann
+
+Peek liest SSH-Konfiguration und YAML-Inventar gleichzeitig ein. Angaben zum
+selben Host führt es zu einem Eintrag zusammen. Wenn Quellen unterschiedliche
+Werte enthalten, zeigt Peek den verwendeten Wert und macht auch die anderen
+Angaben samt ihrer Herkunft sichtbar.
+
+Die Terminalansicht teilt sich in eine Hostliste und die Details des
+ausgewählten Hosts. Du kannst die Liste filtern und mit der Eingabetaste die
+voreingestellte Verbindung öffnen. Mit `c` wählst du eine andere
+Verbindungsmethode. Ohne eigene Konfiguration liest Peek direkt
+`~/.ssh/config`.
+
+Peek verändert weder die SSH-Konfiguration noch das YAML-Inventar. Neben der
+Terminalansicht gibt es Befehle, um die zusammengeführte Liste auszugeben und
+Konfiguration oder Inventar zu prüfen.
 
 ## Open Source
 
-## So geht es weiter
+Peek steht unter der [BSD-3-Clause-Lizenz](https://github.com/cozybadgerde/peek/blob/trunk/LICENSE).
+Quellcode und Anleitung findest du im
+[Repository](https://github.com/cozybadgerde/peek), Downloads unter
+[Releases](https://github.com/cozybadgerde/peek/releases).
+
+## Rückmeldungen
+
+Fehler und Vorschläge kannst du im
+[Issue-Tracker](https://github.com/cozybadgerde/peek/issues) melden.

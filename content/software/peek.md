@@ -2,6 +2,11 @@
 title = "Peek"
 description = "Peek führt Server aus deiner SSH-Konfiguration und einem YAML-Inventar in einer Terminalansicht zusammen."
 excerpt = "Deine Server an einem Ort: Hostdetails nachschlagen und direkt aus dem Terminal verbinden."
+
+[image]
+src = "peek.assets/peek-logo.png"
+alt = "Ein Eichhörnchen neben einem Vorratsschrank und dem Schriftzug Peek."
+caption = "Projektlogo von Cozy Badger."
 +++
 
 Peek ist ein Werkzeug für alle, die mehrere Server betreuen. Es führt
@@ -10,18 +15,26 @@ einer YAML-Datei in einer gemeinsamen Übersicht zusammen.
 
 ## Ein Inventar für deine Server
 
-In der SSH-Konfiguration steht, wie du einen Server erreichst. In deinem
-Inventar kann stehen, wofür er da ist und wer ihn betreut. Beschreiben
-beide Quellen denselben Server, zeigt Peek ihn nur einmal an. Du kannst
-nachvollziehen, aus welcher Quelle eine Angabe stammt.
+In der SSH-Konfiguration steht, wie du einen Server erreichst. Im YAML-
+Inventar kannst du festhalten, wofür er da ist, in welcher Umgebung er läuft
+und wer ihn betreut. Peek führt passende Einträge zusammen und zeigt, aus
+welcher Quelle die einzelnen Angaben stammen. Bei widersprüchlichen Werten
+bleibt auch die Angabe der anderen Quelle sichtbar.
 
 ## Vom Inventar zur Verbindung
 
-1. Starte `peek`. Ohne eigene Peek-Konfiguration liest es `~/.ssh/config`.
-2. Wähle links einen Server aus. Rechts siehst du Details zur Verbindung.
-3. Öffne die voreingestellte Verbindung mit der Eingabetaste.
+1. Starte `peek`. Ohne eigene Konfiguration liest es `~/.ssh/config`.
+2. Wähle einen Server aus, um Verbindungsdaten und weitere Angaben zu sehen.
+3. Drücke die Eingabetaste, um die voreingestellte Verbindung zu öffnen.
 
-Beim Einlesen und Zusammenführen verändert Peek seine Quelldateien nicht.
+Mit `c` wählst du eine andere Verbindungsmethode.
+
+Peek liest die Quelldateien nur ein und verändert sie nicht. Du kannst die
+Serverliste außerdem mit `peek list` im Textformat ausgeben.
+
+## Peek im Terminal
+
+![Peeks Terminalansicht mit einer Hostliste links und den Angaben zum ausgewählten Host rechts.](peek.assets/peek.png){caption="Peek 1.0.0 zeigt Serverliste und Hostdetails in einer zweigeteilten Ansicht."}
 
 ## Offen entwickelt
 
