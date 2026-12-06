@@ -44,6 +44,8 @@ Peek steht unter der [BSD-3-Clause-Lizenz](https://github.com/cozybadgerde/peek/
 Quellcode und Anleitung findest du im
 [Repository](https://github.com/cozybadgerde/peek), Downloads unter
 [Releases](https://github.com/cozybadgerde/peek/releases).
+Mehr über meine Open-Source-Arbeit findest du in der
+[Open-Source-Erklärung](../open-source.md).
 
 ## Rückmeldungen
 

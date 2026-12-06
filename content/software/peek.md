@@ -21,11 +21,20 @@ und wer ihn betreut. Peek führt passende Einträge zusammen und zeigt, aus
 welcher Quelle die einzelnen Angaben stammen. Bei widersprüchlichen Werten
 bleibt auch die Angabe der anderen Quelle sichtbar.
 
-## Vom Inventar zur Verbindung
+## Erste Schritte
 
-1. Starte `peek`. Ohne eigene Konfiguration liest es `~/.ssh/config`.
-2. Wähle einen Server aus, um Verbindungsdaten und weitere Angaben zu sehen.
-3. Drücke die Eingabetaste, um die voreingestellte Verbindung zu öffnen.
+Installiere Peek in `~/.local/bin` und starte es:
+
+```sh
+curl -sSfL https://raw.githubusercontent.com/cozybadgerde/peek/trunk/scripts/install.sh \
+  | sh -s -- -b "$HOME/.local/bin"
+peek
+```
+
+Ohne eigene Konfiguration liest Peek `~/.ssh/config`.
+
+1. Wähle einen Server aus, um Verbindungsdaten und weitere Angaben zu sehen.
+2. Drücke die Eingabetaste, um die voreingestellte Verbindung zu öffnen.
 
 Mit `c` wählst du eine andere Verbindungsmethode.
 
@@ -38,8 +47,9 @@ Serverliste außerdem mit `peek list` im Textformat ausgeben.
 
 ## Offen entwickelt
 
-Peek ist Open Source unter der BSD-3-Clause-Lizenz. Quellcode, Anleitungen
-und Downloads findest du auf GitHub.
+Peek steht unter der BSD-3-Clause-Lizenz. Quellcode, Anleitungen und
+Downloads findest du auf GitHub. Mehr über meine Arbeitsweise steht in der
+[Open-Source-Erklärung](../open-source.md).
 
 - [Quellcode und Projektübersicht](https://github.com/cozybadgerde/peek)
 - [Installation](https://github.com/cozybadgerde/peek/blob/trunk/docs/OPERATOR.md)

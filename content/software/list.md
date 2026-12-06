@@ -19,3 +19,6 @@ sie nutzen, ihren Quellcode ansehen und an ihrer Entwicklung mitwirken.
 
 Hier stelle ich dir die einzelnen Produkte vor und zeige dir, wofür sie
 gedacht sind.
+
+Mehr zu meiner Arbeitsweise, den Lizenzen und der Unterstützung findest du
+in meiner [Open-Source-Erklärung](../open-source.md).

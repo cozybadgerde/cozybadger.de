@@ -39,19 +39,29 @@ einbinden. So passt du Schrift und Gestaltung an oder ergänzt eigene
 Integrationen. Cress lädt Schriftarten von deiner Website und aktualisiert
 die Vorschau nach Änderungen.
 
-## Vom Text zur Website
+## Erste Schritte
 
-1. Schreibe deine Inhalte in Markdown und wähle ein Theme.
-2. Prüfe die Seiten in der lokalen Vorschau.
-3. Erstelle die fertigen Dateien und lade sie bei deinem Hoster hoch.
+Installiere Cress nach der
+[Installationsanleitung](https://github.com/cozybadgerde/cress/blob/trunk/docs/INSTALL.md).
+Erstelle eine Website und starte die Vorschau:
+
+```sh
+cress site init my-site
+cress site preview my-site
+```
+
+Öffne die angezeigte Adresse im Browser. Bearbeite `my-site/content/` und
+`my-site/cress.toml`, dann aktualisiere die Seite. Erstelle die fertigen
+Dateien mit `cress site build my-site` und lade sie bei deinem Hoster hoch.
 
 Cress erstellt die Website offline. Hosting und Veröffentlichung bei deinem
 Anbieter bleiben bei dir.
 
 ## Offen entwickelt
 
-Cress ist Open Source unter der BSD-3-Clause-Lizenz. Quellcode, Anleitungen
-und Downloads findest du auf GitHub.
+Cress steht unter der BSD-3-Clause-Lizenz. Quellcode, Anleitungen und
+Downloads findest du auf GitHub. Mehr über meine Arbeitsweise steht in der
+[Open-Source-Erklärung](../open-source.md).
 
 - [Quellcode und Projektübersicht](https://github.com/cozybadgerde/cress)
 - [Installation](https://github.com/cozybadgerde/cress/blob/trunk/docs/INSTALL.md)

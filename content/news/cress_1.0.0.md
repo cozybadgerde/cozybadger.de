@@ -43,6 +43,8 @@ Cress steht unter der [BSD-3-Clause-Lizenz](https://github.com/cozybadgerde/cres
 Quellcode und Anleitungen findest du im
 [Repository](https://github.com/cozybadgerde/cress), Downloads unter
 [Releases](https://github.com/cozybadgerde/cress/releases).
+Mehr über meine Open-Source-Arbeit findest du in der
+[Open-Source-Erklärung](../open-source.md).
 
 ## Rückmeldungen
 

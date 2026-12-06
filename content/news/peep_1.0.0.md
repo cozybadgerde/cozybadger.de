@@ -36,6 +36,8 @@ Peep steht unter der [BSD-3-Clause-Lizenz](https://github.com/cozybadgerde/peep/
 Quellcode und Anleitung findest du im
 [Repository](https://github.com/cozybadgerde/peep), Downloads unter
 [Releases](https://github.com/cozybadgerde/peep/releases).
+Mehr über meine Open-Source-Arbeit findest du in der
+[Open-Source-Erklärung](../open-source.md).
 
 ## Rückmeldungen
 

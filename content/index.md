@@ -36,6 +36,8 @@ Deshalb entwickle ich meine eigenen Projekte als Open Source. Du kannst
 den Quellcode ansehen, die Software selbst nutzen und etwas beitragen.
 
 Unter [Software](software/list.md) stelle ich dir meine Projekte vor.
+Wie ich sie entwickle und unterstütze, erkläre ich in meiner
+[Open-Source-Erklärung](open-source.md).
 
 ## Lass uns sprechen
 

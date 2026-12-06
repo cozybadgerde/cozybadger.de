@@ -40,3 +40,5 @@ Quellcode und Anleitungen findest du im
 [Cress-1.1.0-Downloads](https://github.com/cozybadgerde/cress/releases/tag/v1.1.0)
 und die [Theme-Releases](https://github.com/cozybadgerde/cress-themes/releases)
 stehen auf GitHub bereit.
+Mehr über meine Open-Source-Arbeit findest du in der
+[Open-Source-Erklärung](../open-source.md).

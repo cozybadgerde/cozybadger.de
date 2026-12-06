@@ -34,6 +34,9 @@ Wenn eine Veröffentlichung als Open Source infrage kommt, besprechen
 wir das vorher. Was zu deinem Projekt gehört und was öffentlich werden
 darf, klären wir gemeinsam.
 
+Wie ich meine eigenen Projekte offen entwickle, erkläre ich in meiner
+[Open-Source-Erklärung](open-source.md).
+
 ## Technische Beratung
 
 Du möchtest eine Idee einschätzen lassen, passende Werkzeuge auswählen

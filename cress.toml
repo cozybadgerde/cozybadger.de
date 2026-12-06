@@ -23,6 +23,7 @@ main = [
   { label = "News", url = "/news/list/" },
 ]
 footer = [
+  { label = "Open Source", url = "/open-source/" },
   { label = "Impressum", url = "/impressum/" },
   { label = "Datenschutz", url = "/datenschutz/" },
   { label = "GitHub", url = "https://github.com/cozybadgerde" },
