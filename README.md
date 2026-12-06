@@ -41,8 +41,8 @@ Hetzner Cloud in Falkenstein is planned for hosting, but no deployment is
 configured. The privacy page remains a local draft. Confirm the access-log
 fields and seven-day retention before publication.
 
-Woodruff 0.1.2 is copied unchanged from `cozybadgerde/cress-themes` commit
-`e6b6aa4a43c2a8c55b73f07dc158fe2a577d99b0`. Its BSD-3-Clause license is
+Woodruff 1.1.0 is copied unchanged from `cozybadgerde/cress-themes` commit
+`15cbb4ceea228dc1c2d25dd30ba70ef77d20a7bb`. Its BSD-3-Clause license is
 included in `themes/woodruff/LICENSE`. Builds use the local copy without
 downloading themes.
 

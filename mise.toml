@@ -1,5 +1,5 @@
 [tools]
-"github:cozybadgerde/cress" = "1.0.0"
+"github:cozybadgerde/cress" = "1.1.0"
 "github:shinagawa-web/gomarklint" = "3.3.2"
 taplo = "0.10.0"
 typos = "1.52.2"
