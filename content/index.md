@@ -2,7 +2,7 @@
 title = "Technik, die zu dir passt."
 type = "landing"
 description = "Cozy Badger entwickelt Websites und Software für kleine Unternehmen und Selbstständige. Persönlich, verständlich und mit Open Source im Herzen."
-excerpt = "Websites und Software für kleine Unternehmen und Selbstständige."
+excerpt = "Wo Webangebote angenehm, intuitiv und einfach sind. So, wie sie sein sollten."
 
 [image]
 src = "index.assets/landing.jpg"
