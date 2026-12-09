@@ -22,16 +22,6 @@ Content-Management-System. Mit Cress bleiben die Inhalte in einfachen
 Textdateien. Auf dem Webserver liegen die fertigen Seiten. Dort muss weder
 Cress laufen noch eine Datenbank eingerichtet sein.
 
-Cress enthält drei Themes für unterschiedliche Arten von Websites. Mit
-Cress 1.1.0 kannst du auch lokale Theme-Pakete aus der offiziellen
-[cress-themes-Sammlung](https://github.com/cozybadgerde/cress-themes)
-verwenden. Lade ein Theme-Archiv herunter und entpacke es in den Ordner
-`themes/` deiner Website. Den Themennamen trägst du in `cress.toml` ein.
-Git brauchst du nicht. Die aktuelle Sammlung setzt Cress 1.1.0 oder neuer
-innerhalb der Version 1 voraus.
-
-Woodruff, das Theme dieser Website, findest du ebenfalls in der Sammlung.
-
 ## Eigene Schriftarten und Styles
 
 Seit Cress 1.1.0 kannst du lokale Schriftarten, Stylesheets und HTML-Snippets
@@ -56,6 +46,28 @@ Dateien mit `cress site build my-site` und lade sie bei deinem Hoster hoch.
 
 Cress erstellt die Website offline. Hosting und Veröffentlichung bei deinem
 Anbieter bleiben bei dir.
+
+## Cress-Themes
+
+Cress erstellt die Website, das Theme bestimmt ihre Gestaltung. Cress enthält
+drei Themes. In der separaten
+[cress-themes-Sammlung](https://github.com/cozybadgerde/cress-themes) findest
+du weitere Designs, darunter Woodruff, das Theme dieser Website.
+
+Die folgenden Beispiele zeigen dieselbe Cress-Vorlage mit englischem
+Beispieltext und Platzhalterbildern in zwei Themes:
+
+![Woodruff mit schwebender Navigation und einer Titelkarte vor einem Platzhalterbild.](cress.assets/woodruff.webp){caption="Woodruff: Beispiel einer Startseite mit Platzhalterbild."}
+
+![Bluebell mit abgerundeten Flächen, farbigem Hintergrund und einem Platzhalterbild.](cress.assets/bluebell.webp){caption="Bluebell: dieselbe Vorlage mit einem anderen Layout."}
+
+Mit Cress 1.1.0 kannst du Themes aus der Sammlung als lokale Pakete
+verwenden. Lade ein Theme-Archiv herunter und entpacke es in den Ordner
+`themes/` deiner Website. Den Themennamen trägst du in `cress.toml` ein.
+Git brauchst du nicht. Die aktuelle Sammlung setzt Cress 1.1.0 oder neuer
+innerhalb der Version 1 voraus.
+
+[Alle Themes mit Beispielen ansehen](https://github.com/cozybadgerde/cress-themes/blob/trunk/docs/THEMES.md)
 
 ## Offen entwickelt
 

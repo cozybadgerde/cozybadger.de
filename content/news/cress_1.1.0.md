@@ -5,9 +5,9 @@ excerpt = "Cress 1.1.0 ergänzt eigene Schriftarten und Styles und unterstützt 
 published_at = "2026-12-03"
 
 [image]
-src = "cress_1.1.0.assets/cress-logo.webp"
-alt = "Cress-Logo mit einer Maus unter einem grünen Blatt."
-caption = "Unveränderte Projektgrafik von Daniel Schier unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+src = "cress_1.1.0.assets/woodruff.webp"
+alt = "Beispiel einer Cress-Startseite mit dem Woodruff-Theme und einem Platzhalterbild."
+caption = "Das Woodruff-Theme mit englischem Beispieltext und Platzhalterbild."
 +++
 
 ## Mehr Möglichkeiten zur Anpassung

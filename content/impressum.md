@@ -5,6 +5,7 @@ description = "Anbieterkennzeichnung und Kontakt für Cozy Badger."
 [image]
 src = "impressum.assets/contract.jpg"
 alt = "Ein Dachs hält ein Dokument in den Pfoten."
+caption = "Illustration: Ein Dachs mit einem Dokument."
 focus = "bottom-right"
 +++
 
