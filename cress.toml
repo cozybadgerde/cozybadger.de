@@ -5,6 +5,17 @@ language = "de"
 host = "https://cozybadger.de"
 copyright = "© Cozy Badger · Daniel Schier"
 
+[profile]
+type = "Organization"
+name = "Cozy Badger"
+email = "hello@cozybadger.de"
+
+[profile.address]
+street = "Fetscherstraße 25"
+postal_code = "01307"
+city = "Dresden"
+country = "DE"
+
 [theme]
 name = "woodruff"
 
@@ -20,6 +31,7 @@ alt = ""
 main = [
   { label = "Software", url = "/software/list/" },
   { label = "Dienstleistungen", url = "/services/" },
+  { label = "Kontakt", url = "/contact/" },
   { label = "News", url = "/news/list/" },
 ]
 footer = [
