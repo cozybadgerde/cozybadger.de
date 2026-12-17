@@ -3,10 +3,6 @@ title = "Datenschutz"
 description = "Informationen zur Verarbeitung personenbezogener Daten bei Cozy Badger."
 +++
 
-> **Entwurf für die lokale Vorschau.** Diese Angaben gehen von einem
-> Hosting über Hetzner Cloud aus. Vor der Veröffentlichung müssen die
-> tatsächliche Einrichtung und der Umfang der Zugriffsdaten geprüft werden.
-
 ## Verantwortlicher
 
 Cozy Badger, Einzelunternehmen
@@ -20,21 +16,30 @@ E-Mail: [hello@cozybadger.de](mailto:hello@cozybadger.de)
 
 ## Hosting und Zugriffsdaten
 
-Für das Hosting dieser Website ist Hetzner Cloud vorgesehen. Anbieter ist
-die Hetzner Online GmbH, Industriestr. 25, 91710 Gunzenhausen, Deutschland.
-Der Serverstandort ist Falkenstein, Deutschland. Mit Hetzner besteht ein
-Vertrag zur Auftragsverarbeitung.
+Für das Hosting dieser Website nutze ich Sliplane. Vertragspartner und
+Auftragsverarbeiter ist die Sliplane GmbH, c/o ECOSIA, Gerichtstraße 23,
+Innenhof 4, 13347 Berlin. Der Serverstandort dieser Website ist Deutschland.
+Mit Sliplane habe ich einen Vertrag zur Auftragsverarbeitung gemäß Art. 28
+DSGVO geschlossen.
 
-Beim Aufruf der Website wird deine IP-Adresse an den Server übermittelt,
-damit die angeforderten Inhalte ausgeliefert werden können. Die
-Verarbeitung dient der Bereitstellung der Website. Mein berechtigtes
-Interesse daran ist die Grundlage nach Art. 6 Abs. 1 lit. f DSGVO.
+Beim Aufruf der Website verarbeitet der Server technische Zugriffsdaten,
+darunter IP-Adresse, Zeitpunkt, angeforderte URL, HTTP-Status, übertragene
+Datenmenge, Referrer und Browserkennung. Diese Verarbeitung ist erforderlich,
+um angeforderte Inhalte auszuliefern, Fehler zu erkennen und die Website
+sicher zu betreiben. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Mein
+berechtigtes Interesse ist der sichere und zuverlässige Betrieb der Website.
 
-Für Zugriffsprotokolle ist eine Speicherdauer von sieben Tagen vorgesehen.
-Welche Daten protokolliert werden, wird vor der Veröffentlichung ergänzt.
+Zugriffsdaten werden im Rahmen der Serverprotokollierung gespeichert und
+gelöscht, sobald sie für Betrieb, Sicherheit und Fehleranalyse nicht mehr
+erforderlich sind. Die konkrete Speicherdauer richtet sich nach den
+Protokollierungseinstellungen des Hostingdienstes.
 
-Weitere Informationen zum Anbieter findest du in der
-[Datenschutzerklärung von Hetzner](https://www.hetzner.com/legal/privacy-policy/).
+Sliplane gibt an, seine Service-Infrastruktur in Deutschland zu betreiben.
+Die Verarbeitungsorte von Kundendaten hängen zusätzlich von der gewählten
+Serverregion ab. Für diese Website ist Deutschland ausgewählt. Weitere
+Informationen findest du in den
+[Compliance-Angaben von Sliplane](https://sliplane.io/de-de/compliance) und
+im [Auftragsverarbeitungsvertrag](https://sliplane.io/legal/dpa).
 
 ## Kontakt per E-Mail
 

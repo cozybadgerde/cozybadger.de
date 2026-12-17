@@ -26,6 +26,12 @@ E-Mail: [hello@cozybadger.de](mailto:hello@cozybadger.de)
 
 Daniel Schier
 
+## Einsatz künstlicher Intelligenz
+
+Einige Texte und Illustrationen auf dieser Website entstehen mit
+Unterstützung künstlicher Intelligenz. Ich prüfe die Inhalte vor der
+Veröffentlichung.
+
 ## Tätigkeitsbereich
 
 Webdesign, Cloud-Management, Softwareentwicklung, IT-Consulting und
