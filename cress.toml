@@ -1,6 +1,6 @@
 [site]
 title = "Cozy Badger"
-description = "Websites und Software für kleine Unternehmen und Selbstständige. Persönlich, verständlich und mit Open Source im Herzen."
+description = "Wo Webangebote angenehm, intuitiv und einfach sind. So, wie sie sein sollten."
 language = "de"
 host = "https://cozybadger.de"
 copyright = "© Cozy Badger · Daniel Schier"
@@ -26,6 +26,13 @@ favicon = "/images/cozy-badger.svg"
 [brand.logo]
 src = "/images/cozy-badger.svg"
 alt = ""
+
+[brand.fonts]
+heading = "static/fonts/signika.woff2"
+body = "static/fonts/poppins-regular.woff2"
+
+[styles]
+custom = ["static/css/fonts.css"]
 
 [navigation]
 main = [

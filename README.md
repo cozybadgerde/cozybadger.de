@@ -124,4 +124,7 @@ Contact Cozy Badger:
 
 ## License
 
-[BSD 3-Clause](LICENSE) © Daniel Schier
+The website's code is licensed under [BSD 3-Clause](LICENSE) © Daniel Schier.
+Signika and Poppins are licensed under the SIL Open Font License 1.1; their
+license and copyright notices are in `static/fonts/`. The fonts are served
+locally and use the Latin character subset provided by Google Fonts.
