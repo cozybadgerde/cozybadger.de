@@ -2,7 +2,7 @@
 
 ## Repository purpose
 
-This is Cozy Badger's German marketing and news website. Cress 1.0.0
+This is Cozy Badger's German marketing and news website. Cress
 generates the site from Markdown content and the local Woodruff theme.
 The audience is small businesses and solopreneurs; keep customer-facing
 language plain, helpful, and specific.
@@ -22,19 +22,20 @@ Run the full validation:
 mise run check
 ```
 
-Run only Markdown validation:
+Run individual checks:
 
 ```bash
-gomarklint
-cd content && gomarklint .
+mise run check:json
+mise run check:markdown
+mise run check:spelling
+mise run check:toml
+mise run check:toml-format
 ```
 
-Check or format TOML:
+Format TOML:
 
 ```bash
-taplo check
-taplo fmt
-taplo fmt --check
+mise run fmt
 ```
 
 Build and preview the site:
@@ -44,8 +45,13 @@ mise run build
 mise run preview
 ```
 
-There is no test suite. Markdown and TOML checks are the relevant automated
-validation, and `mise run build` verifies Cress can render the site.
+For the local container and GHCR release workflows, follow the
+[development instructions](README.md#development). `mise run container:build`
+builds the site before the image; `mise run container:run` rebuilds and serves
+it on `localhost:18080`.
+
+There is no test suite. `mise run check` runs the automated checks, and
+`mise run build` verifies Cress can render the site.
 
 Use the Playwright MCP server for visual confirmation of the local preview.
 Check the landing page and changed pages at desktop and mobile widths after
@@ -57,7 +63,7 @@ site or theme changes.
   frontmatter between `+++` delimiters.
 - `cress.toml` contains site metadata, the theme selection, brand settings,
   and navigation.
-- `themes/woodruff/` is a local copy of Woodruff 0.1.2. Cress renders it
+- `themes/woodruff/` is a local copy of Woodruff. Cress renders it
   through Go templates and reads locale strings from `themes/woodruff/locales/`.
 - `static/` contains files copied unchanged into the site, such as the
   favicon and header logo.

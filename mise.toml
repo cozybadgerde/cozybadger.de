@@ -1,17 +1,27 @@
 [tools]
 "github:cozybadgerde/cress" = "1.1.0"
 "github:shinagawa-web/gomarklint" = "3.3.2"
+jq = "1.8.1"
 taplo = "0.10.0"
 typos = "1.52.2"
 
 [tasks.check]
-description = "Check Markdown, spelling, and TOML without editing files"
+description = "Check JSON, Markdown, spelling, and TOML without editing files"
 depends = [
+  "check:json",
   "check:markdown",
   "check:spelling",
   "check:toml",
   "check:toml-format",
 ]
+
+[tasks."check:json"]
+description = "Validate the JSON configuration files"
+run = """
+for file in .gomarklint.json content/.gomarklint.json themes/woodruff/theme.json; do
+  jq -e -s 'length == 1' "$file" >/dev/null || exit 1
+done
+"""
 
 [tasks."check:markdown"]
 run = "gomarklint && (cd content && gomarklint .)"
@@ -33,6 +43,16 @@ run = "cress site build"
 [tasks.preview]
 description = "Preview the site locally"
 run = "cress site preview --port 0"
+
+[tasks."container:build"]
+description = "Build the site and its local container image"
+depends = ["build"]
+run = "docker build -t cozybadger-site:local ."
+
+[tasks."container:run"]
+description = "Build and serve the site in a local container"
+depends = ["container:build"]
+run = "docker run --rm -p 127.0.0.1:18080:8080 cozybadger-site:local"
 
 [tasks.fmt]
 description = "Format TOML files"
