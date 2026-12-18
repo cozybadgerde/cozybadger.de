@@ -125,4 +125,3 @@ Contact Cozy Badger:
 ## License
 
 [BSD 3-Clause](LICENSE) © Daniel Schier
-
