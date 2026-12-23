@@ -2,6 +2,7 @@
 title = "Peek"
 description = "Peek führt Server aus deiner SSH-Konfiguration und einem YAML-Inventar in einer Terminalansicht zusammen."
 excerpt = "Deine Server an einem Ort: Hostdetails nachschlagen und direkt aus dem Terminal verbinden."
+published_at = "2026-08-01"
 
 [image]
 src = "peek.assets/peek-logo.png"

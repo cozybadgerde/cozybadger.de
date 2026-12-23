@@ -2,6 +2,7 @@
 title = "Peep"
 description = "Peep zeigt aktuelle Systeminformationen in einer einzigen Terminalzeile an."
 excerpt = "Rechnername, Laufzeit und Speichernutzung auf einen Blick. Für dein Terminal oder als Begrüßung beim Login."
+published_at = "2026-08-01"
 
 [image]
 src = "peep.assets/peep-logo.png"

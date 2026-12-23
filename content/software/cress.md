@@ -2,6 +2,7 @@
 title = "Cress"
 description = "Cress erstellt statische Websites aus Markdown und TOML und unterstützt lokal installierte Themes."
 excerpt = "Kleine Websites aus Markdown, mit offiziellen Themes und eigenen Schriftarten und Styles."
+published_at = "2026-12-22"
 
 [image]
 src = "cress.assets/cress-logo.webp"
