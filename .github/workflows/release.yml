@@ -8,11 +8,9 @@ permissions:
   contents: read
 
 jobs:
-  publish:
+  check:
+    name: Validate and build site
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      packages: write
     steps:
       - uses: actions/checkout@v7
         with:
@@ -31,9 +29,44 @@ jobs:
             echo "Invalid release date: $release_date" >&2
             exit 1
           fi
+      - name: Check deploy hook configuration
+        env:
+          DEPLOY_HOOK_URL: ${{ secrets.SLIPLANE_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$DEPLOY_HOOK_URL" ]; then
+            echo "Missing SLIPLANE_DEPLOY_HOOK_URL secret" >&2
+            exit 1
+          fi
       - uses: jdx/mise-action@v5
       - run: mise run check
       - run: mise run build
+      - name: Save built site
+        uses: actions/upload-artifact@v7
+        with:
+          name: built-site
+          path: |
+            public/
+            !public/.cress-output.json
+          if-no-files-found: error
+          include-hidden-files: true
+          overwrite: true
+
+  publish:
+    name: Publish image
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Restore built site
+        uses: actions/download-artifact@v8
+        with:
+          name: built-site
+          path: public/
       - name: Set image name
         id: image
         shell: bash
@@ -53,3 +86,18 @@ jobs:
           tags: |
             ${{ steps.image.outputs.name }}:${{ github.ref_name }}
             ${{ steps.image.outputs.name }}:latest
+
+  deploy:
+    name: Deploy image
+    needs: publish
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Sliplane deployment
+        env:
+          DEPLOY_HOOK_URL: ${{ secrets.SLIPLANE_DEPLOY_HOOK_URL }}
+          IMAGE_TAG: ${{ github.ref_name }}
+        run: |
+          curl --fail-with-body --silent --show-error \
+            --connect-timeout 10 --max-time 60 \
+            --get --data-urlencode "tag=$IMAGE_TAG" \
+            "$DEPLOY_HOOK_URL"

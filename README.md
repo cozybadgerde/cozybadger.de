@@ -96,10 +96,20 @@ git push origin v2026.12.18.1
 
 The workflow checks and builds the tagged commit before publishing it with
 both the version tag and `latest`. `latest` points to the most recently
-published release, not necessarily the newest date. Check the Actions run
-before deploying. The image is built for Linux x86-64; configure GHCR package
-visibility and registry access for the target environment as needed. Deploy
-a versioned tag when an exact, repeatable release is needed.
+published release, not necessarily the newest date. After publishing, the
+workflow requests a Sliplane deployment of the versioned image. Configure
+the registry service in Sliplane and save its complete deploy-hook URL as the
+GitHub Actions secret `SLIPLANE_DEPLOY_HOOK_URL`; treat the URL as a password.
+The [Sliplane guide](https://docs.sliplane.io/guides/github-actions/) covers
+registry access and hook rotation.
+
+Check the Actions run and the deployment status in Sliplane. A successful hook
+request does not confirm that the deployment is healthy. If the hook fails,
+the image is already published; correct the issue and rerun the failed deploy
+job without republishing the image. Validation saves the built site as a
+workflow artifact for the publish job. Rerunning the publish job also updates
+`latest`, even for an older release. The image is built for Linux x86-64;
+configure GHCR package visibility and registry access as needed.
 
 ## Documentation
 
