@@ -29,11 +29,13 @@ Seite sind keine Datenbank und keine Anmeldung zur Inhaltsverwaltung auf
 dem Webserver nötig. Das bedeutet weniger mögliche Angriffspunkte. Auch
 eine statische Website braucht aber sicheres Hosting und aktuelle Software.
 
-## Ein neues Zuhause und offener Quellcode
+## Ein neues Zuhause
 
 Die Website läuft bei [Sliplane](https://sliplane.io/) auf einem Server in
 Deutschland. Dort wird sie als Container bereitgestellt: Das Container-Image
 enthält die fertige Website und den Webserver, der sie ausliefert.
+
+## Offener Quellcode
 
 Auch der [Quellcode dieser Website](https://github.com/cozybadgerde/cozybadger.de)
 ist öffentlich. Im Repository findest du die Inhalte, die Konfiguration und
