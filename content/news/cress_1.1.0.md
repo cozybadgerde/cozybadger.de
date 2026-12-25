@@ -5,9 +5,9 @@ excerpt = "Cress 1.1.0 ergänzt eigene Schriftarten und Styles und unterstützt 
 published_at = "2026-12-03"
 
 [image]
-src = "cress_1.1.0.assets/woodruff.webp"
-alt = "Beispiel einer Cress-Startseite mit dem Woodruff-Theme und einem Platzhalterbild."
-caption = "Das Woodruff-Theme mit englischem Beispieltext und Platzhalterbild."
+src = "cress_1.1.0.assets/cress-themes.jpg"
+alt = "Fünf Cress-Startseiten mit den Themes Woodruff, Foxglove, Bluebell, Iris und Mariposa, wie Spielkarten aufgefächert."
+caption = "Woodruff, Foxglove, Bluebell, Iris und Mariposa mit Beispielinhalten. Screenshots: Cozy Badger, [BSD-3-Clause](https://github.com/cozybadgerde/cress-themes/blob/v1.1.0/LICENSE)."
 +++
 
 ## Mehr Möglichkeiten zur Anpassung

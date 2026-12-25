@@ -55,12 +55,10 @@ drei Themes. In der separaten
 [cress-themes-Sammlung](https://github.com/cozybadgerde/cress-themes) findest
 du weitere Designs, darunter Woodruff, das Theme dieser Website.
 
-Die folgenden Beispiele zeigen dieselbe Cress-Vorlage mit englischem
-Beispieltext und Platzhalterbildern in zwei Themes:
+Die Beispiele zeigen dieselbe Cress-Vorlage mit englischem Beispieltext und
+Platzhalterbildern in fünf Themes:
 
-![Woodruff mit schwebender Navigation und einer Titelkarte vor einem Platzhalterbild.](cress.assets/woodruff.webp){caption="Woodruff: Beispiel einer Startseite mit Platzhalterbild."}
-
-![Bluebell mit abgerundeten Flächen, farbigem Hintergrund und einem Platzhalterbild.](cress.assets/bluebell.webp){caption="Bluebell: dieselbe Vorlage mit einem anderen Layout."}
+![Fünf Cress-Startseiten mit den Themes Woodruff, Foxglove, Bluebell, Iris und Mariposa, wie Spielkarten aufgefächert.](cress.assets/cress-themes.jpg){caption="Woodruff, Foxglove, Bluebell, Iris und Mariposa mit Beispielinhalten."}
 
 Mit Cress 1.1.0 kannst du Themes aus der Sammlung als lokale Pakete
 verwenden. Lade ein Theme-Archiv herunter und entpacke es in den Ordner
